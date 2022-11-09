@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+1. Removed the _**Posted by**_ field in the `InfoModal.js`
